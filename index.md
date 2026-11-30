@@ -69,38 +69,22 @@ At UNC-Chapel Hill, we often collaborate with groups in the
 studying how genetic variants relevant to diseases are associated with changes
 in molecular and cellular phenotypes.
 
-* We collaborate with the [Patro lab](http://www.robpatro.com/) in the
-  development of computational and statistical methods for
-  quantification of RNA transcript abundance, including the software
-  packages [salmon](https://github.com/COMBINE-lab/salmon) for short read
-  RNA-seq, [oarfish](https://github.com/COMBINE-lab/oarfish) for long read RNA-seq and
-  [tximeta](https://github.com/thelovelab/tximeta) for import of
-  data into R/Biconductor.
-* We collaborate with the 
-  [Won lab](https://www.wonlab.org/) and the 
-  [Mohlke lab](https://mohlke.web.unc.edu/) as part of
-  the IGVF consortium, studying the effect of disease-associated GWAS
-  variants via *in vivo* massively parallel reporter assays (MPRA) to
-  assess tissue-, sex-, and treatment-specific allelic effects.
-* We collaborate with the [Stein lab](https://steinlab.org) in the
-  study of genetic risk for neuropsychiatric disorders, leveraging
-  data from molecular assays of chromatin accessibility and the
-  transcriptome in neural progenitor cell lines to macroscale
-  phenotypes such as gross human brain structure measured with MRI.
-  In collaboration with Stein lab researchers, we have developed the 
-  [MRLocus](https://mikelove.github.io/mrlocus) method for identifying
-  causal genes from QTL studies and GWAS.
-* We collaborate with the
-  [Troester lab](https://sph.unc.edu/adv_profile/melissa-troester-phd/) 
-  and the Carolina Breast Cancer Study, investigating the intersection
-  between gene expression profiles of breast tumors and genetic risk
-  for breast cancer, with a focus on racial disparities in patient
-  outcomes.
-* We develop, support, and maintain the
-  [DESeq2](http://bioconductor.org/packages/DESeq2) package
-  for statistical analysis of RNA-seq and other sequencing experiments,
-  and associated packages and workflows for analyzing genomics
-  data. See the [Software](pages/software.html) tab for more details.
+* With the [Patro lab](http://www.robpatro.com/): RNA transcript quantification
+  ([salmon](https://github.com/COMBINE-lab/salmon),
+  [oarfish](https://github.com/COMBINE-lab/oarfish),
+  [tximeta](https://github.com/thelovelab/tximeta)).
+* In the IGVF consortium: the IGVF Catalog, and MPRA quality control,
+  standards, and analysis pipelines.
+* With the [Mohlke lab](https://mohlke.web.unc.edu/): liver and adipose
+  QTL and metabolic GWAS.
+* With the [Stein lab](https://steinlab.org): genetic risk for
+  neuropsychiatric disorders, from chromatin and expression to brain MRI
+  ([MRLocus](https://mikelove.github.io/mrlocus)).
+* With the [Troester lab](https://sph.unc.edu/adv_profile/melissa-troester-phd/)
+  and the Carolina Breast Cancer Study: tumor expression and breast cancer
+  genetic risk, with a focus on racial disparities.
+* [DESeq2](http://bioconductor.org/packages/DESeq2) and related
+  Bioconductor packages (see [Software](pages/software.html)).
 
 ### Past news items
 

@@ -28,6 +28,11 @@ hide_header: true
 
 ### News
 
+* November 2026 - Mike has a talk at Biological Data Science at CSHL on
+  multi-sample long-read RNA-seq analysis. Bea and Justin have posters
+* October 2026 - Bea's manuscript on _splicelogic_ is posted to bioRxiv:
+  [doi: 10.64898/2026.10.30.762958](https://doi.org/10.64898/2026.10.30.762958)
+* October 2026 - Bea has a poster at the RNA Society meeting
 * September 2026 - Rachel successfully defends PhD thesis. Congrats Dr. Sharp!
 * September 2026 - Rachel's paper on social and polygenic risk for bipolar disorder is published in HGG Advances:
   [doi: 10.1016/j.xhgg.2026.100665](https://doi.org/10.1016/j.xhgg.2026.100665) ~

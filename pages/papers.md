@@ -16,8 +16,9 @@ contributions lab members.
 
 **Beatriz Campillo**, **Michael I Love**.
 Deducing splicing events from transcript sets with splicelogic.
-*Preprint*, November 2026.
-[PDF](../assets/splicelogic.pdf)
+*bioRxiv*, October 2026.
+[doi: 10.64898/2026.10.30.762958](https://doi.org/10.64898/2026.10.30.762958)
+~ [PDF](../assets/splicelogic.pdf)
 
 * [splicelogic](https://thelovelab.github.io/splicelogic/) R/Bioconductor package
   ([Bioconductor](https://www.bioconductor.org/packages/splicelogic))
